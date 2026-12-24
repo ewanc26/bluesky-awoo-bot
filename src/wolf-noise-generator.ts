@@ -1,4 +1,3 @@
-// ── Module Header ────────────────────────────────────────
 // Wolf noise generator — builds random strings from a
 // categorized word list for posting to Bluesky.
 
@@ -24,8 +23,6 @@ function getWolfNoises(): {
     throw error;
   }
 }
-
-// ── Generator ────────────────────────────────────────────
 
 /**
  * Build a random wolf-noise string from the categorized word list.

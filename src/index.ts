@@ -1,4 +1,3 @@
-// ── Module Header ────────────────────────────────────────
 // Bluesky Awoo Bot — posts randomly-generated wolf noises
 // on a schedule through the AT Protocol.
 
@@ -31,8 +30,6 @@ function getMinDelayHours() {
   return parseInt(process.env.MIN_DELAY_HOURS ?? "") || 1;
 }
 
-// ── Scheduling ───────────────────────────────────────────
-
 // Pick a random delay between min and max hours — keeps posting
 // unpredictable without being totally irregular
 function getRandomDelay() {
@@ -51,8 +48,6 @@ function getRandomDelay() {
 
   return randomDelay;
 }
-
-// ── Posting ──────────────────────────────────────────────
 
 // Generate and post a single wolf noise to Bluesky
 async function main() {
@@ -92,8 +87,6 @@ async function main() {
   }
 }
 
-// ── Loop ─────────────────────────────────────────────────
-
 // Post on a loop, then wait a random interval before the next post
 async function runLoop() {
   while (true) {
@@ -118,5 +111,4 @@ async function runLoop() {
   }
 }
 
-// Start the loop
 runLoop().catch((error) => console.error("Error in run loop:", error));

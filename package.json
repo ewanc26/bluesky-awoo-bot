@@ -23,5 +23,10 @@
     "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   },
-  "type": "module"
+  "type": "module",
+  "overrides": {
+    "@ts-morph/common": {
+      "minimatch": "^11.0.10"
+    }
+  }
 }

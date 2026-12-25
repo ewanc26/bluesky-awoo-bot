@@ -12,9 +12,9 @@
   "author": "Ewan Croft (ewanc26)",
   "license": "ISC",
   "dependencies": {
-    "@atproto/lex": "^0.3.15",
-    "@atproto/lex-password-session": "^0.2.4",
-    "@bsky/sdk": "^1.5.3",
+    "@atproto/lex": "^0.8.4",
+    "@atproto/lex-password-session": "^0.4.1",
+    "@bsky/sdk": "^2.0.0",
     "cron": "^4.4.2",
     "dotenv": "^18.0.10"
   },

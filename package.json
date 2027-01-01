@@ -15,7 +15,7 @@
     "@atproto/lex": "^0.8.4",
     "@atproto/lex-password-session": "^0.4.1",
     "@bsky/sdk": "^2.0.0",
-    "cron": "^4.4.2",
+    "cron": "^5.0.1",
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
